@@ -1,152 +1,146 @@
 var main_trials = [
 	{
-		"attribute": 'blonde hair'
+		"attribute": 'a tapered jawline'
 	},
 	{
-		"attribute": 'wrinkled skin'
+		"attribute": 'sun-kissed skin'
 	},
 	{
-		"attribute": 'a lip ring'
+		"attribute": 'a straight hairline'
 	},
 	{
-		"attribute": 'a slim neck'
+		"attribute": 'a receding hairline'
 	},
 	{
-		"attribute": 'sparkling eyes'
+		"attribute": 'glossy skin'
 	},
 	{
-		"attribute": 'thin eyebrows'
+		"attribute": 'a rounded chin'
 	},
 	{
-		"attribute": 'light facial hair above the lip'
+		"attribute": 'faint smile lines'
 	},
 	{
-		"attribute": 'facial stubble'
+		"attribute": 'deep forehead lines'
 	},
 	{
-		"attribute": 'no facial hair'
+		"attribute": 'fluttery eyelashes'
 	},
 	{
-		"attribute": 'a wig'
+		"attribute": 'speckled skin'
 	},
 	{
-		"attribute": 'shaggy hair'
+		"attribute": 'close-cropped hair'
 	},
 	{
-		"attribute": 'a bob haircut'
+		"attribute": 'salt-and-pepper hair'
 	},
 	{
-		"attribute": 'a pixie cut'
+		"attribute": 'a soft brow line'
 	},
 	{
-		"attribute": 'a shaved head'
+		"attribute": 'downy facial hair'
 	},
 	{
-		"attribute": 'a sturdy face'
+		"attribute": 'a wispy mustache'
 	},
 	{
-		"attribute": 'a stern face'
+		"attribute": 'a heavy jaw'
 	},
 	{
-		"attribute": 'a square face'
+		"attribute": 'soft under-eye contours'
 	},
 	{
-		"attribute": 'prominent cheekbones'
+		"attribute": 'a narrow frame'
 	},
 	{
-		"attribute": 'round cheekbones'
+		"attribute": 'a lanky build'
 	},
 	{
-		"attribute": 'a lean facial structure'
+		"attribute": 'a compact build'
 	},
 	{
-		"attribute": 'deep-set eyes'
+		"attribute": 'a sinewy physique'
 	},
 	{
-		"attribute": 'pronounced makeup'
+		"attribute": 'a sturdy posture'
 	},
 	{
-		"attribute": 'a full goatee'
+		"attribute": 'slumped shoulders'
 	},
 	{
-		"attribute": 'facial whiskers'
+		"attribute": 'a hunched posture'
 	},
 	{
-		"attribute": 'a broad chin'
+		"attribute": 'smooth cheekbones'
 	},
 	{
-		"attribute": 'a narrow forehead'
+		"attribute": 'hollow cheeks'
 	},
 	{
-		"attribute": 'a broad forehead'
+		"attribute": 'rosy under-eyes'
 	},
 	{
-		"attribute": 'a small nose'
+		"attribute": 'dark under-eye circles'
 	},
 	{
-		"attribute": 'a bulbous nose'
+		"attribute": 'a wide brow'
 	},
 	{
-		"attribute": 'a thick nasal bridge'
+		"attribute": 'a narrow brow'
 	},
 	{
-		"attribute": 'colored lips'
+		"attribute": 'tousled curls'
 	},
 	{
-		"attribute": 'pink lips'
+		"attribute": 'tight curls'
 	},
 	{
-		"attribute": 'thin lips'
+		"attribute": 'highlighted hair'
 	},
 	{
-		"attribute": 'yellow teeth'
+		"attribute": 'split-dyed hair'
 	},
 	{
-		"attribute": 'tender skin'
+		"attribute": 'glossy lips'
 	},
 	{
-		"attribute": 'a ponytail'
+		"attribute": 'chapped lips'
 	},
 	{
-		"attribute": 'a trimmed beard'
+		"attribute": 'a broad hairline'
 	},
 	{
-		"attribute": 'a shaved beard'
+		"attribute": 'a widow\'s peak'
 	},
 	{
-		"attribute": 'a toothy smile'
+		"attribute": 'a drooping eyelid'
 	},
 	{
-		"attribute": 'a toothless smile'
+		"attribute": 'faint freckles'
 	},
 	{
-		"attribute": 'a broad smile'
+		"attribute": 'sun-damaged skin'
 	},
 	{
-		"attribute": 'a bright smile'
+		"attribute": 'a firm jaw'
 	},
 	{
-		"attribute": 'styled hair'
+		"attribute": 'a smooth complexion'
 	},
 	{
-		"attribute": 'a thicker bottom lip'
+		"attribute": 'a tapered waist'
 	},
 	{
-		"attribute": 'an Adam\'s apple'
+		"attribute": 'a rounded figure'
 	},
 	{
-		"attribute": 'a soft jaw'
+		"attribute": 'subtle smile lines'
 	},
 	{
-		"attribute": 'earrings'
+		"attribute": 'a windswept hairstyle'
 	},
 	{
-		"attribute": 'sharp cheekbones'
-	},
-	{
-		"attribute": 'long hair'
-	},
-	{
-		"attribute": 'short hair'
+		"attribute": 'a flushed complexion'
 	}
   ];

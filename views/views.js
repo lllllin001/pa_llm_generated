@@ -58,7 +58,7 @@ Any data that might carry a risk of potential de-anonymization will be destroyed
 Your data, including de-identified data, may be kept for use in future research.<br><br>
 
 <strong>WILL I BE PAID FOR MY PARTICIPATION?</strong><br>
-You will receive $1.50 for your participation in this study.<br><br>
+You will receive $1.40 for your participation in this study.<br><br>
 
 <strong>UCLA Office of the Human Research Protection Program (OHRPP):</strong><br>
 If you have questions about your rights as a research subject, or you have concerns or suggestions and you want to talk to someone other than the researchers, you may contact the UCLA OHRPP by phone: (310) 206-2040; by email: <a href='mailto:participants@research.ucla.edu'>participants@research.ucla.edu</a> or by mail: Box 951406, Los Angeles, CA 90095-1406.<br><br>
