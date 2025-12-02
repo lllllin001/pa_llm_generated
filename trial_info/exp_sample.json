@@ -142,5 +142,11 @@ var main_trials = [
 	},
 	{
 		"attribute": 'a flushed complexion'
+	},
+	{
+		"attribute": 'misty eyes'
+	},
+	{
+		"attribute": 'crow\'s feet'
 	}
   ];
